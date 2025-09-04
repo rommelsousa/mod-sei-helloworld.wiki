@@ -1,9 +1,7 @@
-# Home
-
 Bem-vindo ao diário de bordo do projeto **mod-sei-helloworld**.  
 Aqui registro, passo a passo, meu processo de aprendizagem no desenvolvimento de módulos para o **Sistema Eletrônico de Informações (SEI)**.
 
-## Índice de Passos
+# Índice de Passos
 
 - [Passo 0. Criação do Repositório](#passo-0-criação-do-repositório)
 - Passo 1. Configuração do Ambiente Local _(em breve)_
